@@ -1,6 +1,6 @@
 # Quantum Lab
 
-My hands-on work while learning quantum computing through IBM's "Use a Quantum Computer Today" course, using Qiskit locally.
+My hands-on work while learning quantum computing, using Qiskit locally.
 
 ## 1. Bell states (simulator)
 
