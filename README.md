@@ -1,3 +1,5 @@
+![Quantum Lab, built with IBM Qiskit](assets/banner.svg)
+
 # Quantum Lab
 
 My hands-on work while learning quantum computing, using Qiskit locally.
