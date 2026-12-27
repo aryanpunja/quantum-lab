@@ -1,8 +1,4 @@
-<p align="center">
-  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/IBM_Quantum_System_One.jpg/960px-IBM_Quantum_System_One.jpg" alt="IBM Quantum System One" width="480">
-  <br>
-  <sub>IBM Quantum System One. Photo: <a href="https://commons.wikimedia.org/wiki/File:IBM_Quantum_System_One.jpg">OJB Quantum</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></sub>
-</p>
+<img width="2048" height="1303" alt="image" src="https://github.com/user-attachments/assets/4e049db9-f739-4e29-9b2e-24aa9ce7f85d" />
 
 # Quantum Lab
 
