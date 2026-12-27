@@ -1,4 +1,5 @@
-<img width="500" height="250" alt="image" src="https://github.com/user-attachments/assets/4e049db9-f739-4e29-9b2e-24aa9ce7f85d" />
+<img width="600"  alt="image" src="https://github.com/user-attachments/assets/0a25c1fd-ee9c-4d59-bf0b-bff71280fad5" />
+
 
 # Quantum Lab
 
